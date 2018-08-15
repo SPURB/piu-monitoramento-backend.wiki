@@ -3,8 +3,8 @@
 * Acesso total à internet (solicitar NTI caso não tenha)
 * [Node.js](https://nodejs.org/en/) com `PATH` configurado 
 
-## Setup 
-> Instruções para preparar o ambiente de conversão. Será necessário fazer uma vez este procedimento.
+## Instruções 
+> Preparar o ambiente de conversão. Será necessário fazer apenas uma vez este procedimento.
 1. Download do projeto (`git clone` ou via zip). Veja o exemplo via zip:
 
 ![Download do projeto via ZIP](https://screenshotscdn.firefoxusercontent.com/images/8fce2483-fbbd-4c4e-9709-11ff8a716a35.png)
