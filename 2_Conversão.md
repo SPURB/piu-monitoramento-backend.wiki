@@ -27,4 +27,4 @@
 
 8. Visualize as alterações acessando a url da aplicação na intranet [http://spurbsp163:7080/gestaourbana/piu-monitoramento/](http://spurbsp163:7080/gestaourbana/piu-monitoramento/)
 
-> Para ter certeza da atualziação recarregue a página esvaziando o cache (`ctrl`+`shift`+`R`)
+> Para ter certeza da atualização recarregue a página esvaziando o cache (`ctrl`+`shift`+`R`)
