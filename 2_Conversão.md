@@ -13,7 +13,7 @@
 
 ![inclua os arquivos no diretório input](https://lh4.googleusercontent.com/EVQtrHPzyHcK8IU3PjJroA1CxxdSPihm9rS7aM9uNTLGHuDYRbHhHlUIURtS93b7wreWExmGAniEDA=w1589-h936)
 
-4. Abra o diretório pelo prompt de comando
+4. Abra o diretório pelo prompt com o comando `cd local/copiado/na/etapa/3` 
 
 ![Ir para local pelo prompt](https://lh6.googleusercontent.com/QI2r6PwSFEfg9WDCMXTBWnJ8bvbmTxwKfALvE84XlVVa4Z_49QxzZxpMfLh0EUkMpUDdrqG2fPI6xQ=w1589-h936)
 
