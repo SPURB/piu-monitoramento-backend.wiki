@@ -26,3 +26,5 @@
 7. Vá para o diretório da rede `\\spurbsp163\xampp\htdocs\piu-monitoramento-backend\output` e cole os arquivos copiados
 
 8. Visualize as alterações acessando a url da aplicação na intranet [http://spurbsp163:7080/gestaourbana/piu-monitoramento/](http://spurbsp163:7080/gestaourbana/piu-monitoramento/)
+
+> Para ter certeza da atualziação recarregue a página esvaziando o cache (`ctrl`+`shift`+`R`)
