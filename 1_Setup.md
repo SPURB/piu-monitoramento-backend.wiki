@@ -27,4 +27,4 @@
 
 ![npm install via prompt](https://lh4.googleusercontent.com/8JcWNuAMecgEFY81-nTfP2U36k7CU0eE3nC8fTDFuRMdfR5d4ClGLJ-fFBoCwFm3P7rGdklePUyf9A=w1589-h936)
 
-7. Realize a [a segunda etapa](https://github.com/SPURB/piu-monitoramento-backend/wiki/2.-Convers%C3%A3o) para converter e visualizar os dados
+7. Realize a [a segunda etapa](https://github.com/SPURB/piu-monitoramento-backend/wiki/2_Convers%C3%A3o) para converter e visualizar os dados
