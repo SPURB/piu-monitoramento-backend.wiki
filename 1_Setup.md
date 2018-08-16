@@ -28,4 +28,4 @@ cd local/copiado/na/etapa/3
 
 ![npm install via prompt](https://lh3.googleusercontent.com/u/0/d/1yYpbxP9OAkprnWtNy8UV72WIwNtBC_Sn=s1600-k-iv1)
 
-7. Realize a [a segunda etapa](https://github.com/SPURB/piu-monitoramento-backend/wiki/2_Convers%C3%A3o) para converter e visualizar os dados
+7. Realize [a segunda etapa](https://github.com/SPURB/piu-monitoramento-backend/wiki/2_Convers%C3%A3o) para converter e visualizar os dados
