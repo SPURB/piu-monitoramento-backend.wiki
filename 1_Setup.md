@@ -15,7 +15,7 @@
 
 4. Abra o prompt de comando 
 
-![Abrir prompt de comando no windows](https://lh3.googleusercontent.com/u/0/d/1D9Zte9d20LWrKjbVdhi_OC3LHVrrjWT5=s1600-k-iv1)
+![Abrir prompt de comando no windows](https://lh4.googleusercontent.com/hEQKg-s0NdxzHAoeGcE49oa6ogsaTUH6NqVwo8RiaXPaKaoxKkulzM-wtlQWXoea-oqtxc9Ouy8gFj1N9_Mm=w1498-h942)
 
 5. No prompt abra o diretório copiado na etapa 3 com o comando 
 ```
