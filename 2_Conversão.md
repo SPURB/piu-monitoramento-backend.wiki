@@ -17,7 +17,11 @@
 
 ![Ir para local pelo prompt](https://lh3.googleusercontent.com/u/0/d/1D9Zte9d20LWrKjbVdhi_OC3LHVrrjWT5=s1600-k-iv1)
 
-5. No prompt digite o comando `node createJson.js`. Se der tudo certo deve receber duas mensagens de sucesso. Serão criados dois arquivos no diretório `output`
+5. No prompt digite o comando 
+```
+node createJson.js
+```
+Se der tudo certo deve receber duas mensagens de sucesso. Serão criados dois arquivos no diretório `output`
 
 ![execute o comando node createJson.js](https://lh3.googleusercontent.com/u/0/d/1f9AzuhUDP_t-FhvjhR0-NeBNhDx01roZ=s1600-k-iv1)
 
