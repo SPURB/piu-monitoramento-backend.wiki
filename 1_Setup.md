@@ -17,7 +17,10 @@
 
 ![Abrir prompt de comando no windows](https://lh3.googleusercontent.com/u/0/d/1D9Zte9d20LWrKjbVdhi_OC3LHVrrjWT5=s1600-k-iv1)
 
-5. No prompt abra o diretório copiado na etapa 3 com o comando `cd local/copiado/na/etapa/3` 
+5. No prompt abra o diretório copiado na etapa 3 com o comando 
+```
+cd local/copiado/na/etapa/3
+``` 
 
 ![Ir para local pelo prompt](https://lh3.googleusercontent.com/u/0/d/1D9Zte9d20LWrKjbVdhi_OC3LHVrrjWT5=s1600-k-iv1)
 
