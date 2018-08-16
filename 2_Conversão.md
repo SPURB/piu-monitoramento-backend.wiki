@@ -11,15 +11,15 @@
 
 2. Inclua no diretório `input` deste projeto os dois arquivos copiados
 
-![inclua os arquivos no diretório input](https://lh4.googleusercontent.com/7axKYqHM0hsjSt_ebFg7c6kiviGmbg2grSAjHH4W12yupj0P_gJ1nbmtrkDgVI7DxbNVSgTtBRZodg=w1920-h944)
+![inclua os arquivos no diretório input](https://lh3.googleusercontent.com/u/0/d/1G-45KSDGIYfdPs66bZyhiN4NUCnqX7Pf=s1600-k-iv1)
 
 4. Abra o diretório pelo prompt com o comando `cd local/deste/projeto/no/computador` 
 
-![Ir para local pelo prompt](https://lh5.googleusercontent.com/rfPozHSl1BZemouGVLpSDTifoOygTQICy1u7t6oleJ5boaAvBo1HeutcsWn8-gl6dud-cnz0njiesg=w1920-h944)
+![Ir para local pelo prompt](https://lh3.googleusercontent.com/u/0/d/1D9Zte9d20LWrKjbVdhi_OC3LHVrrjWT5=s1600-k-iv1)
 
 5. No prompt digite o comando `node createJson.js`. Se der tudo certo deve receber duas mensagens de sucesso. Serão criados dois arquivos no diretório `output`
 
-![execute o comando node createJson.js](https://lh6.googleusercontent.com/Or_hsOPwjlUrxJU0BwHHMnrHYikf0EZC4RDgeSQ-setAGUALQvNY9g--gRWC7yikjijlGIo986LvPA=w1920-h944)
+![execute o comando node createJson.js](https://lh3.googleusercontent.com/u/0/d/1f9AzuhUDP_t-FhvjhR0-NeBNhDx01roZ=s1600-k-iv1)
 
 6. Copie os arquivos do diretório `output` (`hiperlinks.json`e `monitoramento.json`)
 
