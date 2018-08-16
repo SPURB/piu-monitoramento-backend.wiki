@@ -19,7 +19,7 @@
 
 5. No prompt abra o diretório copiado na etapa 3 com o comando `cd local/copiado/na/etapa/3` 
 
-![Ir para local pelo prompt](https://lh3.googleusercontent.com/7No0iKxVJL35EKygAVj1P9BYZkj5RIjVPaxoyuHoj41l_g8Tjam96dZEst6bD2Z8IfAuawb7-V6hOQ=w1920-h944)
+![Ir para local pelo prompt](https://lh3.googleusercontent.com/u/0/d/1D9Zte9d20LWrKjbVdhi_OC3LHVrrjWT5=s1600-k-iv1)
 
 6. Digite o comando `npm install` para instalação das dependências do Node. Aguarde a mensagem do prompt
 
