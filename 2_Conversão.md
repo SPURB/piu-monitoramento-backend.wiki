@@ -9,7 +9,7 @@
 ## Instruções
 1. Copie do diretório da rede os arquivos 
 * `\\spurbsp01\PIUs_Monitoramento\02_Sistema monitoramento\PIU_Documentacao.xlsx` e
-* `\\spurbsp01\PIUs_Monitoramento\02_Sistema monitoramento\Alimentação Json\dadosexcel.xlsx` 
+* `\\spurbsp01\PIUs_Monitoramento\02_Sistema monitoramento\Alimentação Json\dadosexcel.xlsx` ([instruções para criar este arquivo](https://github.com/SPURB/piu-monitoramento-backend/wiki/2_Como-criar-arquivo-dadosexcel.xlsx))
 
 2. Inclua no diretório `input` deste projeto os dois arquivos copiados
 
