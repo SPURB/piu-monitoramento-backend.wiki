@@ -11,7 +11,7 @@
 
 3. Copie o local do diretório descompactado
 
-![Copie o local deste arquivo](https://lh6.googleusercontent.com/VQ5Xyd5xYSSbbHbuBSoEH0qnUQXesynzj5sLWwZE7hq-QLQaDuUCkDhojktBU03AaODL7HY6Vv4qfw=w1589-h936)
+![Copie o local deste arquivo](https://lh4.googleusercontent.com/7722u2kHo6JmtzKUq8hvJMZOnpXa4rvrEugS1TSQ0gifD-7PnLzyPV6ahJbOibz5pINM4prPkONq0A=w1920-h944)
 
 4. Abra o prompt de comando 
 
@@ -19,7 +19,7 @@
 
 5. No prompt abra o diretório copiado na etapa 3 com o comando `cd local/copiado/na/etapa/3` 
 
-![Ir para local pelo prompt](https://lh6.googleusercontent.com/QI2r6PwSFEfg9WDCMXTBWnJ8bvbmTxwKfALvE84XlVVa4Z_49QxzZxpMfLh0EUkMpUDdrqG2fPI6xQ=w1589-h936)
+![Ir para local pelo prompt](https://lh3.googleusercontent.com/7No0iKxVJL35EKygAVj1P9BYZkj5RIjVPaxoyuHoj41l_g8Tjam96dZEst6bD2Z8IfAuawb7-V6hOQ=w1920-h944)
 
 6. Digite o comando `npm install` para instalação das dependências do Node. Aguarde a mensagem do prompt
 
