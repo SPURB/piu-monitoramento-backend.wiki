@@ -15,11 +15,11 @@
 
 4. Abra o diretório pelo prompt com o comando `cd local/deste/projeto/no/computador` 
 
-![Ir para local pelo prompt](https://lh6.googleusercontent.com/QI2r6PwSFEfg9WDCMXTBWnJ8bvbmTxwKfALvE84XlVVa4Z_49QxzZxpMfLh0EUkMpUDdrqG2fPI6xQ=w1589-h936)
+![Ir para local pelo prompt](https://lh5.googleusercontent.com/rfPozHSl1BZemouGVLpSDTifoOygTQICy1u7t6oleJ5boaAvBo1HeutcsWn8-gl6dud-cnz0njiesg=w1920-h944)
 
 5. No prompt digite o comando `node createJson.js`. Se der tudo certo deve receber duas mensagens de sucesso. Serão criados dois arquivos no diretório `output`
 
-![execute o comando node createJson.js](https://lh3.googleusercontent.com/Szohngg_9J4HGzigGGjGLCGPs8KwrJt5hDYiObEDAz82rwf9egNHCupCkP1BgCr0L8XTkFCUZC58GA=w1589-h936)
+![execute o comando node createJson.js](https://lh6.googleusercontent.com/Or_hsOPwjlUrxJU0BwHHMnrHYikf0EZC4RDgeSQ-setAGUALQvNY9g--gRWC7yikjijlGIo986LvPA=w1920-h944)
 
 6. Copie os arquivos do diretório `output` (`hiperlinks.json`e `monitoramento.json`)
 
