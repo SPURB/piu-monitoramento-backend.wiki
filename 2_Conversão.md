@@ -13,7 +13,9 @@
 
 ![inclua os arquivos no diretório input](https://lh3.googleusercontent.com/u/0/d/1G-45KSDGIYfdPs66bZyhiN4NUCnqX7Pf=s1600-k-iv1)
 
-4. Abra o diretório pelo prompt com o comando `cd local/deste/projeto/no/computador` 
+4. Abra o diretório pelo prompt com o comando 
+```cd local/deste/projeto/no/computador
+``` 
 
 ![Ir para local pelo prompt](https://lh3.googleusercontent.com/u/0/d/1D9Zte9d20LWrKjbVdhi_OC3LHVrrjWT5=s1600-k-iv1)
 
