@@ -7,7 +7,9 @@
 * Acesso de gravação do diretório `\\spurbsp163` 
 
 ## Instruções
-1. Copie do diretório da rede os arquivos `\\spurbsp01\PIUs_Monitoramento\02_Sistema monitoramento\PIU_Documentacao.xlsx`e `\\spurbsp01\PIUs_Monitoramento\02_Sistema monitoramento\Alimentação Json\dadosexcel.xlsx`
+1. Copie do diretório da rede os arquivos 
+* `\\spurbsp01\PIUs_Monitoramento\02_Sistema monitoramento\PIU_Documentacao.xlsx` e
+* `\\spurbsp01\PIUs_Monitoramento\02_Sistema monitoramento\Alimentação Json\dadosexcel.xlsx` 
 
 2. Inclua no diretório `input` deste projeto os dois arquivos copiados
 
