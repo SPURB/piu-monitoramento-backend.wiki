@@ -11,7 +11,7 @@
 
 2. Inclua no diretório `input` deste projeto os dois arquivos copiados
 
-![inclua os arquivos no diretório input](https://lh4.googleusercontent.com/UB_oqZ2K1XVi-fh1Kuye40eGuT8TKaMO_Seu919deiWBArvnW5sRCC_Wbk0w3SlokTkUYjmXay-DAw=w1920-h944)
+![inclua os arquivos no diretório input](https://lh4.googleusercontent.com/7axKYqHM0hsjSt_ebFg7c6kiviGmbg2grSAjHH4W12yupj0P_gJ1nbmtrkDgVI7DxbNVSgTtBRZodg=w1920-h944)
 
 4. Abra o diretório pelo prompt com o comando `cd local/deste/projeto/no/computador` 
 
